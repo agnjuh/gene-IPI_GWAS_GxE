@@ -35,7 +35,7 @@ If you use this repository or build upon its workflow, please cite:
 **Author:** Ágnes Judit Juhász  
 **ORCID:** https://orcid.org/0000-0002-7318-4539  
 
-This work was developed by Ágnes Judit Juhász as part of her MSc thesis research conducted within the Perinatal Research Laboratory at the Sahlgrenska Academy, University of Gothenburg. Institutional affiliation reflects the research environment only and does not imply ownership of the intellectual property.
+This work was developed by Ágnes Judit Juhász as part of her MSc thesis research conducted within the Perinatal Research Laboratory at the Sahlgrenska Academy, University of Gothenburg.
 
 This repository is released under the MIT License.  
 Copyright (c) 2024–2025 Ágnes Judit Juhász
